@@ -1,0 +1,9 @@
+{
+  "name": "eventory-event-ticketing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview --host 0.0.0.0", "server": "node server/index.js" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "express": "latest", "cors": "latest", "dotenv": "latest", "@supabase/supabase-js": "latest", "qrcode.react": "latest" },
+  "devDependencies": {}
+}
